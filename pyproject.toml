@@ -1,0 +1,14 @@
+[project]
+name = "droidpilot"
+version = "0.1.0"
+description = "Voice + screen agent for Android. Talk, it taps. Works with any model."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+droidpilot = "droidpilot.cli:main"
+
+[tool.setuptools]
+packages = ["droidpilot"]
